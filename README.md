@@ -3,7 +3,7 @@
 <a href="https://yesidcasallas.com/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <img src="./assets/banner-light.svg" alt="Yesid Casallas. Full-stack, data and AI" width="100%">
+    <img src="./assets/banner-light.svg" alt="Yesid Casallas. Full-stack, data and AI. A pixel-art flying horse and a rocket" width="100%">
   </picture>
 </a>
 
