@@ -1,15 +1,22 @@
 <div align="center">
 
+<a href="https://yesidcasallas.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <img src="./assets/banner-light.svg" alt="Yesid Casallas. Full-stack, data and AI" width="100%">
+  </picture>
+</a>
+
 # Hey, I'm Yesid 👋
 
 ### I turn messy data into decisions, and ideas into software that ships.
 
-Full-stack · Data · AI — from Bogotá, Colombia 🇨🇴
+Final-semester Systems Engineering student · Bogotá, Colombia 🇨🇴
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://yesidcasallas.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/yesidcasallas/)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@yesidcasallasx)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/yesidcasallasx/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-58CC02?style=for-the-badge&logo=googlechrome&logoColor=000437)](https://yesidcasallas.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1CB0F6?style=for-the-badge)](https://www.linkedin.com/in/yesidcasallas/)
+[![YouTube](https://img.shields.io/badge/YouTube-FFC800?style=for-the-badge&logo=youtube&logoColor=000437)](https://www.youtube.com/@yesidcasallasx)
+[![Instagram](https://img.shields.io/badge/Instagram-FF86D0?style=for-the-badge&logo=instagram&logoColor=000437)](https://www.instagram.com/yesidcasallasx/)
 
 🟢 **Available for new projects and opportunities**
 
