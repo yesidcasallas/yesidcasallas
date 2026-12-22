@@ -58,7 +58,8 @@ A model that flags customers likely to leave in their first months, so the busin
 - 🎮 **[CiberFamilias](https://yesidcasallas.com/proyectos/ciberfamilias)**: games that teach cybersecurity to students and their families.
 - 🫁 **Lung cancer detection**: a neural network that classifies CT scans as normal, benign or malignant.
 - 🖼️ **AI product images**: backgrounds, scenes and variations for online stores from a single photo.
-- 💬 **AI data agents**: specialized agents that answer business questions in plain language.
+- 💬 **AI data agents**: a team of specialized agents that routes each business question to the right expert and answers from real data.
+- 🛍️ **[Clothing e-commerce](https://github.com/yesidcasallas/store)**: a full-stack online store, containerized and built end to end.
 - 📐 **[Pitágoras ML](https://pitagoras-ml.vercel.app)**: watch a neural network solve triangles, layer by layer. [Code](https://github.com/yesidcasallas/pitagoras-ml)
 
 **[Explore all my projects →](https://yesidcasallas.com/proyectos)**
@@ -70,14 +71,14 @@ A model that flags customers likely to leave in their first months, so the busin
 | | |
 | :-- | :-- |
 | **Languages** | Python · TypeScript · JavaScript · SQL · Java · PHP |
-| **Frontend** | Next.js · React · Astro · Tailwind CSS · MapLibre GL · ECharts |
-| **Backend** | Node.js · Express · Django · GraphQL |
+| **Frontend** | Next.js · React · Astro · HTML · CSS · Tailwind CSS · MapLibre GL · ECharts |
+| **Backend** | Node.js · Express · Django · REST APIs · GraphQL |
 | **Data** | Polars · PySpark · Pandas · Jupyter · Power BI |
 | **Machine learning** | PyTorch · Scikit-learn · XGBoost |
 | **Databases** | PostgreSQL · Supabase · MySQL · MariaDB · SQL Server · MongoDB · Redis |
 | **AI** | Claude · ChatGPT · GitHub Copilot |
 | **Testing** | Vitest · Playwright |
-| **Infra** | Docker · Linux · Vercel · Git · PowerShell |
+| **Infra** | Docker · Linux · Vercel · Git · CI/CD · PowerShell |
 
 ---
 
