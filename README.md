@@ -4,7 +4,7 @@
 
 ### I turn messy data into decisions, and ideas into software that ships.
 
-Backend · Data · AI — from Bogotá, Colombia 🇨🇴
+Full-stack · Data · AI — from Bogotá, Colombia 🇨🇴
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://yesidcasallas.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/yesidcasallas/)
@@ -28,21 +28,40 @@ Backend · Data · AI — from Bogotá, Colombia 🇨🇴
 
 ## Selected work
 
+### 🗺️ Conflict on the map · Socio-environmental geoviewer
+
+A public map for a Colombian government entity that tracks socio-environmental conflicts and early warnings across mining, energy and hydrocarbons.
+
+**9** official data layers · **2,200+** automated tests · built to WCAG 2.1 AA · **[See it live →](https://visor.yesidcasallas.com/)**
+
+### 📡 What is the competition selling? · Telecom offer radar
+
+Collects the offers of Colombian telecom operators in one place to analyze, compare and export, with an AI agent and Telegram alerts.
+
+**~80** operators tracked · fixed, mobile, cybersecurity and cloud · **[Read the case →](https://yesidcasallas.com/proyectos/radar-ofertas)**
+
+### 🏥 Less paperwork, more care · Medical claims and auditing
+
+A platform for a healthcare provider where AI reads supporting PDFs, even scanned ones. Now being tested with real users.
+
+**6** user roles · **100+** test files · **[Read the case →](https://yesidcasallas.com/proyectos/radicacion-ips)**
+
 ### 📉 Who's about to leave? · Customer churn prediction
 
 A model that flags customers likely to leave in their first months, so the business can act before they do.
 
-**210,000+** customer records · **~235** variables explored, narrowed down to the ones that matter · pipeline moved to distributed processing
+**210,000+** customer records · **~235** variables explored, narrowed down to the ones that matter
 
-### 🤖 Ask your data anything · AI data agents
+### ✨ And there's more
 
-A team of specialized agents that takes a question in plain language, routes it to the right expert and answers from real business data: customers, revenue, segments and product recommendations.
+- 🌱 **[Environmental Governance Index](https://yesidcasallas.com/proyectos/indice-gobernanza-ambiental)**: 51 indicators across 11 dimensions, turned into public dashboards.
+- 🎮 **[CiberFamilias](https://yesidcasallas.com/proyectos/ciberfamilias)**: games that teach cybersecurity to students and their families.
+- 🫁 **Lung cancer detection**: a neural network that classifies CT scans as normal, benign or malignant.
+- 🖼️ **AI product images**: backgrounds, scenes and variations for online stores from a single photo.
+- 💬 **AI data agents**: specialized agents that answer business questions in plain language.
+- 📐 **[Pitágoras ML](https://pitagoras-ml.vercel.app)**: watch a neural network solve triangles, layer by layer. [Code](https://github.com/yesidcasallas/pitagoras-ml)
 
-### 🛍️ From zero to checkout · Clothing e-commerce
-
-A full-stack online store, containerized and built end to end: interface, backend and database.
-
-**[See the code →](https://github.com/yesidcasallas/store)**
+**[Explore all my projects →](https://yesidcasallas.com/proyectos)**
 
 ---
 
@@ -51,11 +70,13 @@ A full-stack online store, containerized and built end to end: interface, backen
 | | |
 | :-- | :-- |
 | **Languages** | Python · TypeScript · JavaScript · SQL · Java · PHP |
-| **Web & APIs** | Next.js · React · Tailwind CSS · Node.js · Express |
-| **Data** | Polars · PySpark · Pandas · Jupyter |
-| **Machine learning** | Scikit-learn · XGBoost |
-| **Databases** | PostgreSQL · Supabase · MySQL · MariaDB · SQL Server · MongoDB |
+| **Frontend** | Next.js · React · Astro · Tailwind CSS · MapLibre GL · ECharts |
+| **Backend** | Node.js · Express · Django · GraphQL |
+| **Data** | Polars · PySpark · Pandas · Jupyter · Power BI |
+| **Machine learning** | PyTorch · Scikit-learn · XGBoost |
+| **Databases** | PostgreSQL · Supabase · MySQL · MariaDB · SQL Server · MongoDB · Redis |
 | **AI** | Claude · ChatGPT · GitHub Copilot |
+| **Testing** | Vitest · Playwright |
 | **Infra** | Docker · Linux · Vercel · Git · PowerShell |
 
 ---
@@ -64,7 +85,7 @@ A full-stack online store, containerized and built end to end: interface, backen
 
 ### Got a problem worth solving?
 
-Systems Engineering student, always building. Right now I'm deep into multi-agent systems and local AI models.
+Always building. Right now I'm deep into multi-agent systems and local AI models.
 
 **[Let's talk →](https://www.linkedin.com/in/yesidcasallas/)**
 
