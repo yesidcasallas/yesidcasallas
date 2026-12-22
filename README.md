@@ -32,41 +32,22 @@ Final-semester Systems Engineering student · Bogotá, Colombia
 
 ## `~/` selected work
 
-### Conflict on the map · Socio-environmental geoviewer
+<div align="center">
 
-A public map for a Colombian government entity that tracks socio-environmental conflicts and early warnings across mining, energy and hydrocarbons.
+<a href="https://visor.yesidcasallas.com/"><img src="./assets/cards/geoviewer.svg" width="400" alt="Conflict on the map. A public map of socio-environmental conflicts and early warnings for a Colombian government entity. 9 layers · 2,200+ tests."></a>
+<a href="https://yesidcasallas.com/proyectos/radar-ofertas"><img src="./assets/cards/offer-radar.svg" width="400" alt="What is the competition selling?. Telecom offers in one place to analyze, compare and export, with an AI agent and Telegram alerts. ~80 operators."></a>
+<a href="https://yesidcasallas.com/proyectos/radicacion-ips"><img src="./assets/cards/medical-claims.svg" width="400" alt="Less paperwork, more care. AI reads supporting PDFs, even scanned ones, for a healthcare provider. In testing with real users. 6 roles · 100+ test files."></a>
+<picture><img src="./assets/cards/churn.svg" width="400" alt="Who&#x27;s about to leave?. Flags customers likely to leave in their first months, so the business can act before they do. 210,000+ records · ~235 vars."></picture>
+<a href="https://yesidcasallas.com/proyectos/indice-gobernanza-ambiental"><img src="./assets/cards/governance-index.svg" width="400" alt="Measuring what matters. The Environmental Governance Index for mining and energy, turned into public dashboards. 51 indicators · 11 dimensions."></a>
+<a href="https://yesidcasallas.com/proyectos/ciberfamilias"><img src="./assets/cards/ciberfamilias.svg" width="400" alt="Cybersecurity, but fun. Games that teach students and their families to stay safe online. learn by playing."></a>
+<a href="https://yesidcasallas.com/proyectos"><img src="./assets/cards/lung-cancer.svg" width="400" alt="A second pair of eyes. A neural network that classifies lung CT scans as normal, benign or malignant. 3 classes."></a>
+<a href="https://yesidcasallas.com/proyectos"><img src="./assets/cards/product-images.svg" width="400" alt="One photo, endless scenes. AI backgrounds, scenes and variations for online stores from a single product photo. generative AI."></a>
+<picture><img src="./assets/cards/data-agents.svg" width="400" alt="Ask your data anything. Specialized agents route each business question to the right expert and answer from real data. multi-agent."></picture>
+<a href="https://github.com/yesidcasallas/store"><img src="./assets/cards/store.svg" width="400" alt="From zero to checkout. A full-stack clothing store, containerized and built end to end. public code."></a>
+<a href="https://pitagoras-ml.vercel.app"><img src="./assets/cards/pitagoras-ml.svg" width="400" alt="Watch a network think. A neural network solves right triangles while you see every layer at work. public code · live demo."></a>
+<a href="https://yesidcasallas.com/proyectos"><img src="./assets/cards/all.svg" width="400" alt="ls ~/projects. My portfolio, with the story and the architecture behind the work. yesidcasallas.com."></a>
 
-**9** official data layers · **2,200+** automated tests · built to WCAG 2.1 AA · **[See it live →](https://visor.yesidcasallas.com/)**
-
-### What is the competition selling? · Telecom offer radar
-
-Collects the offers of Colombian telecom operators in one place to analyze, compare and export, with an AI agent and Telegram alerts.
-
-**~80** operators tracked · fixed, mobile, cybersecurity and cloud · **[Read the case →](https://yesidcasallas.com/proyectos/radar-ofertas)**
-
-### Less paperwork, more care · Medical claims and auditing
-
-A platform for a healthcare provider where AI reads supporting PDFs, even scanned ones. Now being tested with real users.
-
-**6** user roles · **100+** test files · **[Read the case →](https://yesidcasallas.com/proyectos/radicacion-ips)**
-
-### Who's about to leave? · Customer churn prediction
-
-A model that flags customers likely to leave in their first months, so the business can act before they do.
-
-**210,000+** customer records · **~235** variables explored, narrowed down to the ones that matter
-
-### And there's more
-
-- **[Environmental Governance Index](https://yesidcasallas.com/proyectos/indice-gobernanza-ambiental)**: 51 indicators across 11 dimensions, turned into public dashboards.
-- **[CiberFamilias](https://yesidcasallas.com/proyectos/ciberfamilias)**: games that teach cybersecurity to students and their families.
-- **Lung cancer detection**: a neural network that classifies CT scans as normal, benign or malignant.
-- **AI product images**: backgrounds, scenes and variations for online stores from a single photo.
-- **AI data agents**: a team of specialized agents that routes each business question to the right expert and answers from real data.
-- **[Clothing e-commerce](https://github.com/yesidcasallas/store)**: a full-stack online store, containerized and built end to end.
-- **[Pitágoras ML](https://pitagoras-ml.vercel.app)**: watch a neural network solve triangles, layer by layer. [Code](https://github.com/yesidcasallas/pitagoras-ml)
-
-**[Explore all my projects →](https://yesidcasallas.com/proyectos)**
+</div>
 
 ---
 
