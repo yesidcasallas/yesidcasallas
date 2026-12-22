@@ -23,10 +23,14 @@ Final-semester Systems Engineering student · Bogotá, Colombia
 
 ## `~/` what I can do for you
 
-- **Make your data useful.** Pipelines that clean, move and analyze millions of records.
-- **See what's coming.** Predictive models built around a business question, not just a metric.
-- **Let your team just ask.** AI agents that answer business questions in plain language.
-- **Build the whole thing.** APIs, databases and web apps, from first commit to deploy.
+<div align="center">
+
+<picture><source media="(max-width: 900px)" srcset="./assets/cards/do-data-mobile.svg"><img src="./assets/cards/do-data.svg" width="49%" alt="Make your data useful. Pipelines that clean, move and analyze millions of records."></picture>
+<picture><source media="(max-width: 900px)" srcset="./assets/cards/do-predict-mobile.svg"><img src="./assets/cards/do-predict.svg" width="49%" alt="See what&#x27;s coming. Predictive models built around a business question, not just a metric."></picture>
+<picture><source media="(max-width: 900px)" srcset="./assets/cards/do-agents-mobile.svg"><img src="./assets/cards/do-agents.svg" width="49%" alt="Let your team just ask. AI agents that answer business questions in plain language."></picture>
+<picture><source media="(max-width: 900px)" srcset="./assets/cards/do-build-mobile.svg"><img src="./assets/cards/do-build.svg" width="49%" alt="Build the whole thing. APIs, databases and web apps, from first commit to deploy."></picture>
+
+</div>
 
 ---
 
@@ -53,17 +57,18 @@ Final-semester Systems Engineering student · Bogotá, Colombia
 
 ## `~/` my toolbox
 
-| | |
-| :-- | :-- |
-| **Languages** | Python · TypeScript · JavaScript · SQL · Java · PHP |
-| **Frontend** | Next.js · React · Astro · HTML · CSS · Tailwind CSS · MapLibre GL · ECharts |
-| **Backend** | Node.js · Express · Django · REST APIs · GraphQL |
-| **Data** | Polars · PySpark · Pandas · Jupyter · Power BI |
-| **Machine learning** | PyTorch · Scikit-learn · XGBoost |
-| **Databases** | PostgreSQL · Supabase · MySQL · MariaDB · SQL Server · MongoDB · Redis |
-| **AI** | Claude · ChatGPT · GitHub Copilot |
-| **Testing** | Vitest · Playwright |
-| **Infra** | Docker · Linux · Vercel · Git · CI/CD · PowerShell |
+<div align="center">
+
+<picture><source media="(max-width: 900px)" srcset="./assets/cards/stack-languages-mobile.svg"><img src="./assets/cards/stack-languages.svg" width="49%" alt="languages: Python, TypeScript, JavaScript, SQL, Java, PHP"></picture>
+<picture><source media="(max-width: 900px)" srcset="./assets/cards/stack-frontend-mobile.svg"><img src="./assets/cards/stack-frontend.svg" width="49%" alt="frontend: Next.js, React, Astro, HTML, CSS, Tailwind CSS, MapLibre GL, ECharts"></picture>
+<picture><source media="(max-width: 900px)" srcset="./assets/cards/stack-backend-mobile.svg"><img src="./assets/cards/stack-backend.svg" width="49%" alt="backend: Node.js, Express, Django, REST APIs, GraphQL"></picture>
+<picture><source media="(max-width: 900px)" srcset="./assets/cards/stack-data-mobile.svg"><img src="./assets/cards/stack-data.svg" width="49%" alt="data: Polars, PySpark, Pandas, Jupyter, Power BI"></picture>
+<picture><source media="(max-width: 900px)" srcset="./assets/cards/stack-machine-learning-mobile.svg"><img src="./assets/cards/stack-machine-learning.svg" width="49%" alt="machine learning: PyTorch, Scikit-learn, XGBoost"></picture>
+<picture><source media="(max-width: 900px)" srcset="./assets/cards/stack-databases-mobile.svg"><img src="./assets/cards/stack-databases.svg" width="49%" alt="databases: PostgreSQL, Supabase, MySQL, MariaDB, SQL Server, MongoDB, Redis"></picture>
+<picture><source media="(max-width: 900px)" srcset="./assets/cards/stack-ai-mobile.svg"><img src="./assets/cards/stack-ai.svg" width="49%" alt="ai: Claude, ChatGPT, GitHub Copilot"></picture>
+<picture><source media="(max-width: 900px)" srcset="./assets/cards/stack-infra-testing-mobile.svg"><img src="./assets/cards/stack-infra-testing.svg" width="49%" alt="infra testing: Docker, Linux, Vercel, Git, CI/CD, PowerShell, Vitest, Playwright"></picture>
+
+</div>
 
 ---
 
