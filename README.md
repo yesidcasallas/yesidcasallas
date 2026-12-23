@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://yesidcasallas.com/">
-  <img src="./assets/banner.svg" alt="Yesid Casallas. Full-stack, data and AI. A pixel-art flying horse and a rocket on a black terminal" width="100%">
+  <img src="./assets/banner-queen.svg" alt="Yesid Casallas. Full-stack, data and AI. A pixel-art flying horse, a chess queen and a rocket on a black terminal" width="100%">
 </a>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=58CC02)](https://yesidcasallas.com/)
