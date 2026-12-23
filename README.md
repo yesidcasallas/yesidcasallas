@@ -26,8 +26,8 @@
 ## `~/` toolbox
 
 <picture>
-  <source media="(max-width: 900px)" srcset="./assets/tools-50-mobile.svg">
-  <img src="./assets/tools-50.svg" alt="Tools I use: Python, TypeScript, JavaScript, SQL, Java, PHP, Rust, Next.js, React, Astro, HTML, CSS, Tailwind CSS, MapLibre GL, ECharts, Three.js, Tauri, Node.js, Express, Django, REST APIs, GraphQL, Polars, PySpark, Pandas, Jupyter, Power BI, PyTorch, Scikit-learn, XGBoost, PostgreSQL, Supabase, MySQL, MariaDB, SQL Server, MongoDB, Redis, Valkey, Claude, ChatGPT, GitHub Copilot, Docker, Linux, Vercel, Git, pnpm, CI/CD, PowerShell, Vitest, Playwright" width="100%">
+  <source media="(max-width: 900px)" srcset="./assets/tools-55-mobile.svg">
+  <img src="./assets/tools-55.svg" alt="Tools I use: Python, TypeScript, JavaScript, SQL, Java, PHP, Rust, Next.js, React, Astro, HTML, CSS, Tailwind CSS, MapLibre GL, ECharts, Three.js, Tauri, Node.js, Express, Django, REST APIs, GraphQL, Polars, PySpark, Pandas, Jupyter, Power BI, PyTorch, Scikit-learn, XGBoost, PostgreSQL, Supabase, MySQL, MariaDB, SQL Server, MongoDB, Redis, Valkey, Claude Code, OpenCode, Codex, Orca, ChatGPT, Kimi, Jan, GitHub Copilot, Docker, Linux, Vercel, Git, pnpm, CI/CD, PowerShell, Vitest, Playwright" width="100%">
 </picture>
 
 **[Got a problem worth solving? Let's talk →](https://www.linkedin.com/in/yesidcasallas/)**
