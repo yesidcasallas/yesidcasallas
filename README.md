@@ -27,7 +27,7 @@
 
 <picture>
   <source media="(max-width: 900px)" srcset="./assets/toolbox-mobile.svg">
-  <img src="./assets/toolbox.svg" alt="Tools I use: Python, TypeScript, JavaScript, SQL, Java, PHP, Next.js, React, Astro, HTML, CSS, Tailwind CSS, MapLibre GL, ECharts, Node.js, Express, Django, REST APIs, GraphQL, Polars, PySpark, Pandas, Jupyter, Power BI, PyTorch, Scikit-learn, XGBoost, PostgreSQL, Supabase, MySQL, MariaDB, SQL Server, MongoDB, Redis, Claude, ChatGPT, GitHub Copilot, Docker, Linux, Vercel, Git, CI/CD, PowerShell, Vitest, Playwright" width="100%">
+  <img src="./assets/toolbox.svg" alt="Tools I use: Python, TypeScript, JavaScript, SQL, Java, PHP, Rust, Next.js, React, Astro, HTML, CSS, Tailwind CSS, MapLibre GL, ECharts, Three.js, Tauri, Node.js, Express, Django, REST APIs, GraphQL, Polars, PySpark, Pandas, Jupyter, Power BI, PyTorch, Scikit-learn, XGBoost, PostgreSQL, Supabase, MySQL, MariaDB, SQL Server, MongoDB, Redis, Valkey, Claude, ChatGPT, GitHub Copilot, Docker, Linux, Vercel, Git, pnpm, CI/CD, PowerShell, Vitest, Playwright" width="100%">
 </picture>
 
 **[Got a problem worth solving? Let's talk →](https://www.linkedin.com/in/yesidcasallas/)**
